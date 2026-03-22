@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>배틀로얄 FPS</title>
+  </head>
+  <body>
+    <div id="ui">
+      <div id="overlay">
+        <h1>배틀로얄 FPS</h1>
+        <p>WASD 이동 · Shift 스프린트 · Space 점프 · 좌클릭 사격</p>
+        <label>닉네임 <input id="name" type="text" maxlength="24" placeholder="닉네임" /></label>
+        <button id="play" type="button">입장</button>
+        <p id="hint" class="muted">입장 후 화면을 클릭하면 마우스 뷰가 잠깁니다.</p>
+      </div>
+      <div id="hud" class="hidden">
+        <div id="crosshair" aria-hidden="true"></div>
+        <div id="health-bar"><span id="health-fill"></span></div>
+        <div id="br-info"></div>
+        <div id="ammo">라운드: <span id="phase"></span></div>
+      </div>
+    </div>
+    <canvas id="c"></canvas>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
