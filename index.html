@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>쿼터뷰 총 테스트</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div id="score">점수: 0</div>
+      <div id="health">체력: 100</div>
+      <div id="hint">마우스로 조준 · 클릭 또는 스페이스로 발사</div>
+    </div>
+    <div id="gameover" class="hidden">
+      <h1>게임 오버</h1>
+      <p id="final-score"></p>
+      <button type="button" id="restart">다시 하기</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
